@@ -1,4 +1,3 @@
-# truck-uav-pv-environments
 # Truck-UAV delivery environments with distributed PV charging
 
 This repository reproduces the synthetic and Shenzhen simulation environments used in the routing and energy management study. Each instance describes a 12-hour delivery day with fixed truck timetables, candidate UAV sorties and shared charging stations. The release covers environment construction and the experimental inputs.
